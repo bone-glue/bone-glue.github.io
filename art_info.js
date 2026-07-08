@@ -1,6 +1,12 @@
 //New image info goes here :)
 var curimg;
-const artArray = [{
+const artArray = [
+    {
+        img: "mouse.png",
+        title: "Underneath",
+        desc: "Digital - 2026<br>A little mousey weaving their own tale."
+    },
+    {
         img: "stairs.png",
         title: "Now & Then",
         desc: "Digital - 2025<br>Follow a nomad on their journey."
